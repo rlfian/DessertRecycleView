@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "lat.pam.desertrecycleview.app-mergeDebugResources-36:/values-watch-v21/values-watch-v21.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Robby Hertansyah\\.gradle\\caches\\8.13\\transforms\\76a6fe4d21c1eb4441b5ded400bb136e\\transformed\\appcompat-1.8.0\\res\\values-watch-v21\\values-watch-v21.xml",
+                    "from": {
+                        "startLines": "2,6,10",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,271,499",
+                        "endLines": "5,9,13",
+                        "endColumns": "12,12,12",
+                        "endOffsets": "266,494,724"
+                    }
+                }
+            ]
+        }
+    ]
+}
